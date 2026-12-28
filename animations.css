@@ -1,0 +1,24 @@
+.one{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    animation-name: one;
+    animation-duration: 5s;
+    /* background: repeating-linear-gradient(to right, red 0% 2%,blue 2% 4%,green 4% 6%,orange 6% 8%); */
+    /* background: repeating-radial-gradient(black 0% 2%, white 2% 4%); */
+    background: conic-gradient(red 0deg 80deg,blue 80deg 180deg,green 180deg 270deg,orange 270deg);
+    border-radius: 50%;
+}
+
+@keyframes one{
+    10%{
+        transform: scaleY(-1);
+    }
+    10%{
+        transform: rotateY(50deg);
+    }
+    100%{
+        transform: translate(150px);
+    }
+}
+

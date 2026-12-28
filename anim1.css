@@ -1,0 +1,13 @@
+.two{
+    width:400px;
+    height:400px;
+    background-color: red;
+    animation-name: two;
+    animation-duration: 10s;
+    background:linear-gradient( blue,yellow,green);
+}
+@keyframes two{
+    20%{
+        transform:scaleY(-2);
+    }
+}

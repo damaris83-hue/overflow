@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Landing page</title>
+
+    <!--bootstrap 5.3 Css CDN-->
+
+    <link href="https:/cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!--custom external css link (option for real local setups,matching style.css below)-->
+
+    <link rel="stylesheet" href="style.css">
+
+
+<style>
+
+/* Custom properties mapping */
+:root {
+    --primary-color: #4f46e5;
+    --secondary-color: #0f172a;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #334155;
+    background-color: #f8fafc;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary-color) !important;
+    letter-spacing: -0.5px;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #e0e7ff 0%, #ffffff 100%);
+    padding: 8rem 0 6rem 0;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+    border-color: #4338ca;
+    transform: translateY(-2px);
+}
+
+.feature-card {
+    border: none;
+    border-radius: 1rem;
+    transition: all 0.3s ease;
+    background: #ffffff;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    background-color: #e0e7ff;
+    color: var(--primary-color);
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+}
+
+footer {
+    background-color: var(--secondary-color);
+}
+</style>
+</head>
+<body>
+
+    <!--navigation bar--->
+<nav class="navbar navbar-expand-lg nav-light bg-white fixed-top shadow-sm">
+
+<div class="container">
+    <a class="navbar navbar-brand fs-3" href="#">Flexisite</a>
+    <button class="navbar-toggle navbar-toggler"  type="button"  data-bs-toggle="collapse"
+    data-bs-target="navbarnav" aria-controls="navbarnav"  aria-expanded="false" aria-label="toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse  navbar-collapse" id="navbarnav">
+ <ul class="navbar-nav ms-auto text-center">
+    <li class="nav-item">
+        <a class=""nav-link active fw-semibold px-3" aria-current="page" href="#hero">Home</a>
+    </li>
+    <li class=" nav-item">
+        <a class="nav-link fw-semibold px-3" href="#Features">features</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link fw-semibold px-3" href="#cta">Getstarted</a>
+    </li>
+ </ul>
+</div>
+</div>
+</nav>
+
+<---hero section---->
+
+    <header id="hero" class="hero-section d-flex align-item-center min-vh-75">
+        <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6" text-center text-lg-start">
+                <h1 class="display-4 fw-bold text-dark 1h-sm mb-3">
+                    Build beatiful,responsive web pages<span class="text-primary">faster</span>
+                </h1>
+                <p class="lead text-muted mb-4">
+                    Combine the robust structure ofHTML5,the creative power of custom CSS overrides,and the light lighting-fast responsiveness of bootstrap grids.
+                </p>
+                <div class="d-flex justify-content-center justify-content-lg-start gap-3">
+            <a href="#cta" class="btn btn-primary btn-lg shadpow-sm">Launch App</a>
+            <a href=""features" class="btn btn-outline-secondary btn-lg">Explore features</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </header>
+
+<-----features section---->
+    <section id="features" class="py-5 my-5">
+        <div class=""container">
+        <div class="text-center mb-5 max-w-2xl mx-auto">
+            <h2 class="fw-bold text-dark display-6">why developers love this stack</h2>
+            <p class="text-muted">the ultimate combination for rapid layout delivary and fine-grained visual control</p>
+        </div>
+
+        <div class="row g-4">
+
+            
+            <---feature 1---->
+
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 feature-card shadow-sm">
+                        <div class="card-body">
+                            <div class="feature-icon">B</div>
+                            <h3 class="h4 card-title fw-bold text-dark mb-3">bootstrap grid</h3>
+                            <p class="card-text text-muted">leverage a fully responsive,12-column mobile-first flexbox framework out of the box.</p>
+                        </div>
+                    </div>
+                </div>
+
+         <----feature 2---->
+            <div class="col-md-4">
+                <div class="card h-100 p-4 feature-card shadow-sm">
+                    <div class="card-body">
+                        <div class="feature-icon">#</div>
+                        <h3 class="h4 card-title fw-bold text-dark mb-3">Custom CSS</h3>
+                        <p class="card-text text-muted">Inject custom properties,unique transitions, and structureal rules to override defaults cleanly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <---action bar/cta section--->
+
+        <section id="cta" class"py-5 bg-primary text-white text-center rounded-4 mx-3 mx-md-5 my-5 shadow">
+            <div class="container py-4">
+                <h2 class="fw-bold mb-3">ready to deploy your next project?</h2>
+                <p class="mb-4 opacity-75 max-w-xl mx-auto">grab this template bundle and accelerate tour deployment pipeline workflow immediately</p>
+
+                <button class="btn btn-light btn-lg fw-bold text-primary px-4 py-2" onclick="alert('template ready!')"Download blueprint></button>
+            
+            </div>
+        </section>
+
+
+        <!----FOOTER-->
+        <footer class="text-white py-4 mt-auto">
+            <div class ="container text-center">
+                <p class="mb-2 opacity-50">&copy;2026 flexisite workspace.built with HTML,css,&amp;Bootstrap.</p>
+                <div class="d-flex justify-content-center gap-3 opacity-75">
+                <a href="#" class="text-white text-decoration-none small">privacy policy</a>
+                <span class="text-muted">|</span>
+                <a href="#" class="text-white text-decoration-none small">terms of service</a>
+            </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bndle.min.js"></script>
+
+
+</body>
+</html>

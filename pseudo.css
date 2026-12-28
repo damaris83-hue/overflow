@@ -1,0 +1,56 @@
+p::first-line{
+    color: red;
+}
+
+p::first-letter{
+    color: blue;
+    font-size: 50px;
+}
+
+p::before{
+    content: "Hello";
+}
+
+p::after{
+    content: "Bye";
+}
+
+p::selection{
+    background-color: skyblue;
+    color: red;
+}
+
+ul li::marker{
+    color: rgb(5, 163, 13);
+
+}
+
+a:visited{
+    color: green;
+}
+
+a:hover{
+    color: red;
+    font-size: 50px;
+    text-decoration: none;
+}
+
+P:hover{
+    color: green;
+}
+
+ul li:first-child{
+    color: green;
+}
+
+ul li:last-child{
+    color: red;
+}
+
+ul li:nth-child(odd){
+    color: blue;
+}
+
+ul li:hover{
+    font-size: 25px;
+}

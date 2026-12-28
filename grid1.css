@@ -1,0 +1,51 @@
+.main {
+    display:grid;
+    grid-template-columns: 50% 50%;
+    gap:10px;
+}
+   .container{
+    width:80%;
+    margin:auto;
+   } 
+   .one{
+    border:2px solid blue;
+    border-radius:7px;
+    text-align: center;
+   }
+ .two{
+    border:2px solid blue;
+    border-radius:7px;
+    text-align: center;
+   }
+   
+   .three{
+    border:2px solid blue;
+    border-radius:7px;
+    text-align: center;
+   }
+   .four{
+    border:2px solid blue;
+    border-radius:7px;
+    text-align: center;
+   }
+   .five{
+    border:2px solid blue;
+    border-radius:7px;
+    text-align: center;
+   }
+   .six{
+    border:2px solid blue;
+    border-radius:7px;
+    text-align: center;
+   }
+   .seven
+   {
+    border:2px solid blue;
+    border-radius:7px;
+    text-align: center;
+   }
+   .eight{
+    border:2px solid blue;
+    border-radius:7px;
+    text-align: center;
+   }

@@ -1,0 +1,96 @@
+.main{
+    display:flex;
+    justify-content: space-between;
+    
+}
+.two ul li{
+    display:inline;
+}
+.two ul li a{
+    padding-left:25px;
+    text-decoration: none;
+    color:white;
+
+}
+.container{
+    width:80%;
+    margin:auto;
+}
+.bg{
+    background-color:black;
+}
+.one{
+    color:white;
+}
+.two{
+    padding-top: 2px;
+}
+
+
+.x i{
+    font-size:50px;
+    color:brown;
+
+}
+
+.y i{
+    font-size:50px;
+    color:blue;
+}
+.z i{
+    font-size:50px;
+    color:yellow;
+
+}
+.three{
+    width:35%;
+text-align:center;
+}
+.four{
+    width:35%;
+    text-align: center;
+}
+.five{
+    width:35%;
+    text-align: center;
+}
+.section2 img{
+    
+    width:400px;
+    height:300px;
+    position:absolute;
+    top:0;
+    right:0;
+}
+.section3{
+    width:300px;
+    height:300px;
+    background-color: skyblue;
+    position:relative;
+    outline: 2px solid blue;
+    outline-offset: -20px;
+    text-align:center;
+    float:center;
+}
+.section3 i{
+    font-size: 50px;
+    color:blueviolet;
+}
+.section3 h1{
+    position:absolute;
+    top:30px;
+    text-align:center;
+}
+.section3 p{
+    position:absolute;
+    bottom:50px;
+    text-align: center;
+}
+.section3{
+    position:absolute;
+    bottom:0;
+    right:0;
+}
+    
+    
+

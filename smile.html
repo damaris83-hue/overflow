@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <script type="smile2">
+        function smileshape(); void
+            var canvas= document.getElementbyId('my canvas');
+            if(canvas.getcontext)
+            {
+                var ctx=canvas.getcontext('2d');
+                ctx.beginpath();
+                ctx.arc(75,75,50,0,math.pI*2,true); // outer circle
+                ctx.moveto(110,75);
+                ctx.arc(75,75,30,0,math.pI,false); // mouth
+                ctx.moveto(65,65,);
+                ctx.arc(60,65,5,0,math.pI*2,true); // left eye
+                ctx.moveto(95,65);
+                ctx.arc(90,65,5,0,math,.pI*2 ,true); // Right eye
+                ctx.stroke();
+ }
+        </script>
+
+</head>
+<body onload="(smileshape);">
+    <h1>draw a smile shape</h1>
+    <canvas id="mycanvas"></canvas>
+</body>
+</html>

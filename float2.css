@@ -1,0 +1,76 @@
+h{
+    text-align: center;
+}          
+          
+          h1{
+    color:blue;
+    
+}
+.one{
+text-align: center;
+    background-color:bisque;
+    float:left;
+    width:20%;
+    padding: 10px;
+    
+    
+
+}
+.one i{
+    font-size: 50px;
+}
+h2{
+    color:red;
+}
+.two{
+    background-color:bisque ;
+text-align: center;
+    float:left;
+    width:20%;
+    margin: 0px 10px;
+    padding: 10px;
+    
+    
+
+} 
+.two i{
+    font-size: 50px;
+}
+h3{
+    color:green;
+}
+.three{
+text-align: center;
+    background-color:bisque;
+    width:20%;
+    margin: 0px 10px;
+    padding: 10px;
+
+    
+    float:left;
+}
+.three i{
+    font-size: 50px;
+}
+h4 {
+    color:aqua;
+}
+.four{
+    background-color: bisque;
+width:20%;
+text-align: center;
+    float:left;
+    padding: 10px;
+
+}
+.four i {
+    font-size: 50px;
+}
+.container{
+    width:80%;
+    margin:auto;
+
+}
+
+
+

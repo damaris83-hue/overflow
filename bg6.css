@@ -1,0 +1,94 @@
+
+.one{
+    width:50%;
+    color:orange;
+    float:left;
+}
+
+.two{
+float:left;
+    width:30%;
+    text-align: right;
+    padding-top:15px;
+    
+}
+.two ul li{
+    display: inline;
+}
+.container{
+    width:80%;
+    margin:auto;
+}
+
+.bg{
+    background-color:blue;
+    height:75px;
+}
+.two ul li a{
+    color:white;
+    text-decoration: none;
+    padding-left:20px;
+}
+.clear{
+    content:"";
+    clear: s;
+}
+.three{
+    text-align:center;
+}
+.bgimg{
+    background-image: url(tower.jpg);
+    background-position: center;
+    background-size: cover;
+    width:20px 20px;
+}
+.four{
+    float: left;
+    width:25%;
+}
+.five{
+    width:25%;
+    text-align: right;
+    padding-top: 18px;
+}
+.five input[type="text"]{
+    padding: 5px 5px 5px 5px;
+}
+.five input[type="submit"]{
+    background-color: red;
+    color:white;
+    border:none;
+    padding:5px 8px;
+
+}
+.six{
+    width:33%;
+    text-align: center;
+    float:left;
+    margin-top: 20px;
+}
+.six h1{
+    text-align: left;
+
+}
+.seven h1{
+
+    text-align: left;
+}
+.p{
+    text-align: right;
+}
+.seven{
+    width:35%;
+    text-align: right;
+    float:right;
+    margin-top: 20px;
+    background-color: grey;
+}
+.eight{
+     text-align:center ;
+     background-color: skyblue;
+     padding:5px 0px;
+     color:white;
+}
+

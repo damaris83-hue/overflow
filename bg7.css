@@ -1,0 +1,57 @@
+.bgimg{
+    background-image: url(skyy.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    padding:100px 0px;
+
+
+}
+
+.main xyz{
+    text-align: left;
+ width: 20%;
+    float:left;
+    padding:10px;
+    display: flex;
+    justify-content: space-between;
+    background-color: blueviolet;
+}
+.two{
+    text-align: center;
+    width: 20%;
+    float:left;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    background-color: aqua;
+    gap:20px;
+}
+.clear{
+    content: "";
+    clear:both;
+}
+.three{
+    text-align:center;
+    float:left;
+    width:20%;
+    background-color: pink;
+}
+.container{
+    width:50%;
+    margin:auto;
+
+}
+.four{
+    background-color:yellow;
+    float:left;
+    width:50%;
+    text-align: right;
+    display:flex;
+    justify-content: space-between;
+    
+}
+.four input[type="text"]{
+    padding: 5px 5px 5px 5px;
+    text-align: right;
+}

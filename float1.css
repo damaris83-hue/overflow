@@ -1,0 +1,27 @@
+float.css>
+.student,h1,table{
+    width:20%;
+ float:left;
+ border; 50px dashed;
+ border-color-line: brown;s
+}
+.housewives,h2,table{
+    float:left;
+    width: 20%;
+    text-align: right;
+    border:40px dotted;
+    border-color-line: aqua;
+}
+.workingprofessionals,h3,table{
+    float:left;
+    width: 20%;
+    border-width: 40pxs solid;
+    text-align: right;
+    border-color-line: aliceblue;
+}
+.non-ITprofessionals,h4,table,tr,th,td{
+    border-color: blueviolet;
+    border-inline: 50px;
+    float:right;
+    width: 20%;text-align:right;
+}

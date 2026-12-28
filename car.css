@@ -1,0 +1,116 @@
+.one{
+    float:left;
+    width:50%;
+    color:orange;
+}
+.two{
+    float:left;
+    width:50%;
+    text-align:right;
+    padding-top:15px;
+}
+.two ul li{
+    display: inline;
+}
+.container{
+    width:80%;
+    margin:auto;
+}
+.bg{
+    background-color: blue;
+    height:75px;
+}
+.two ul li a{
+    text-decoration: none;
+    padding-left: 20px;
+}
+.clear{
+    content:"";
+    clear:both;
+}
+.three{
+    text-align: center;
+}
+.bgimg{
+    background-image:url("ageorgia.jpg");
+background-position:center;
+background-size:cover;
+padding:100px 0px;
+color:white;
+margin-top:-5px;
+border-top: 2px solid orange;
+}
+.four{
+    float:left;
+    width:50%;
+}
+.five{
+    float:left;
+    width:50%;
+    text-align: right;
+    padding-top: 18px;
+}
+.bgcolor{
+    background-color: skyblue;
+    height:75px;
+}
+.six{
+    text-align: left;
+}
+.seven{
+    width:33%;
+    text-align: left;
+    margin-top: 5px;
+}
+.eight{
+    width:33%;
+    text-align: left;
+    margin-top:5px ;
+}
+.nine{
+    width:33%;
+    text-align: left;
+    margin-top: 5px;
+}
+.ten{
+    padding-top: 0%;
+    float: right;
+    text-align: left;
+}
+.eleven a input[type="name"]{
+    background-color: grey;
+    color:white;
+    border:none;
+    padding: 5px 8px;
+}
+.eleven b input[type="phone"]{
+    background-color: grey;
+    color:white;
+    border: none;
+    padding:5px 8px;
+}
+.eleven c input[type="message"]{
+    background-color: grey;
+    color:white;
+    border: none;
+    padding:10px 15px;
+}
+.eleven d input[type="send"]{
+    background-color:red;
+color:white;
+    padding:5px 5px;
+
+}
+.eleven{
+    background-color: grey;
+    float: right;
+    width:40%;
+    text-align:right;
+
+}
+.twelve{
+    text-align: center;
+    background-color: skyblue;
+    padding: 5px 0px;
+    color:white;
+}

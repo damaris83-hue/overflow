@@ -1,0 +1,19 @@
+p{
+    width: 150px;
+    height: 200px;
+    background-color: skyblue;
+    overflow: scroll;
+    overflow-x: hidden;
+    box-shadow: 5px 5px 10px rgb(251, 9, 9);
+}
+
+h1{
+    text-shadow: 12px -12px 5px red;
+}
+
+img{
+    filter: drop-shadow(2px 2px 5px red);
+    /* box-shadow: 2px 2px 5px red; */
+    width: 300px;
+    height: 300px;
+}

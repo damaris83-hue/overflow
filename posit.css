@@ -1,0 +1,11 @@
+.main{
+    background-color: blue;
+    width:70px;
+    position:absolute;
+    top:150px;
+    right:0px;
+    text-align:center;
+    color:white;
+    position:fixed;
+
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Icon Border Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 2rem;
+      background-color: #f4f4f4;
+    }
+
+    /* Icon with border */
+    .icon-border {
+      display: inline-block;
+      font-size: 40px;          /* size of icon */
+      color: #007bff;           /* icon color */
+      border: 3px solid #007bff;/* border color */
+      border-radius: 50%;       /* circular border */
+      padding: 15px;            /* space around icon */
+      transition: all 0.3s ease;
+    }
+
+    .icon-border:hover {
+      background-color: #007bff;
+      color: #fff;              /* invert colors on hover */
+    }
+  </style>
+  <!-- Font Awesome (optional for icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <h1>Icon with Border</h1>
+
+  <!-- Using Emoji -->
+  <span class="icon-border">⭐</span>
+
+  <!-- Using Font Awesome -->
+  <span class="icon-border"><i class="fas fa-heart"></i></span>
+  <span class="icon-border"><i class="fas fa-user"></i></span>
+</body>
+</html>

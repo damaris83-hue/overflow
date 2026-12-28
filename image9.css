@@ -1,0 +1,5 @@
+img{
+    filter:drop-shadow(5px 5px 8px red);
+    width:300px;
+    height:300px;
+}

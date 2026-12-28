@@ -1,0 +1,16 @@
+.one{
+    width:400px;
+    height:400px;
+    background-color: blue;
+    animation-name: one;
+    animation-duration: 5s;
+    background:conic-gradient(red 0deg 30deg, yellow 40deg 60deg, blue, green);
+}
+@keyframes one{
+
+    50%{
+        transform:rotatex(50deg);
+
+    }
+    
+}

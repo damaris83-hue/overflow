@@ -1,0 +1,332 @@
+
+
+@media screen and (min-width:320px) and (max-width:450){
+    .one{
+        color:orange;
+
+    }
+    .one h1{
+        display:inline;
+    }
+    .one{
+        text-align: right;
+        padding-top: 15px;
+    }
+    .two ul li{
+         display: inline;
+    }
+    .two ul li a{
+        text-decoration: none;
+        padding: 35px;
+    }
+    .bg{
+        background-color: white;
+        height:75px;
+    }
+    .daffodils{
+        background-color: red;
+        color:white;
+        border:none;
+        padding: 7px 10px;
+    }
+    .daffodils{
+        text-decoration: none;
+    }
+    .main1{
+        display: flex;
+        justify-content: space-between;
+    }
+    .section1{
+        float:center;
+        width:30%;
+    }
+    .section1 h1{
+        font-size: 100px;
+        font-style: normal;
+    }
+    .blue i{
+         font-size: 60px;
+         background-color: red;
+    }
+    .yellow i{
+        font-size: 60px;
+        background-color: black;
+    }
+    .b{
+        display: block;
+    }
+    .binary  img{
+            padding: 60px 0px;
+    }
+    .tulip{
+        background-color: red;
+        color:white;
+        border:none;
+        padding: 10px 20px;
+        text-decoration: none;
+    }
+    .zinnia{
+        background-color: black;
+        color:white;
+        border:none;
+        padding:10px 15px;
+        text-decoration: none;
+    }
+    .main2{
+        display: flex;
+        justify-content: space-between;
+    }
+    .four{
+        width:80%;
+        text-align: center;
+        margin-right: 20px;
+        border:1px solid black;
+    }
+    .five{
+        width:80%;
+        text-align: center;
+        margin-right: 20px;
+        border: 1px solid black;
+        border-spacing: 5px;
+    }
+    .five:hover{
+        border-top-color: red;
+    }
+    .five img{
+        width:70px;
+        height:70px;
+    }
+    .six{
+        width:80%;
+        text-align: center;
+        margin-right: 20px;
+        border:1px solid black;
+    }
+    .six:hover{
+        border-top-color: red;
+    }
+    .four:hover{
+        border-top-color: red;
+    }
+    .main3{
+        display: flex;
+        justify-content: space-between;
+    }
+    .seven{
+        text-align: center;
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+    .hibiscus{
+        background-color: black;
+        color:white;
+        border:none;
+        padding:10px 15px;
+    }
+    .hibiscus{
+        text-decoration: none;
+    }
+    .a{
+        align-items: center;
+    }
+    .a{
+        text-align: center;
+        margin-top: 40px;
+    }
+    .hibiscus:hover{
+        background-color: white;
+    }
+    .section3{
+        text-align: center;
+    }
+    .section3{
+        margin-top: 15%;
+        margin-bottom: 15%;
+    }
+    .main4{
+        display:grid;
+        grid-template-columns: auto;
+    }
+    .img{
+        background-image: url("fruits.jpeg");
+        background-position: center;
+        background-size: cover;
+        padding: 100px 50px;
+        color:pink;
+        margin-top: -5px;
+        border-top: 2px solid red;
+    }
+    .section4 h1{
+        font-size: 150px;
+        color:white;
+        font-size: normal;
+        text-align: center;
+    }
+    .eight{
+        width:60%;
+        text-align: left;
+        margin-top: 20px;
+    }
+    .red{
+        font-size: 80px;
+    }
+    .eight:hover{
+        color:red;
+    }
+    .text1{
+        background-color: black;
+        color:white;
+        border:none;
+        padding:10px 15px;
+    }
+    .period1{
+        display: flex;
+        justify-content: space-between;
+    }
+    .nine{
+        width:60%;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .text2{
+        background-color: black;
+        color:white;
+        border:none;
+        padding:10px 15px;
+    }
+    .period2{
+       display:flex;
+       justify-content: space-between;
+    }
+    .ten{
+        width:60%;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .violet{
+        font-size: 90px;
+    }
+    .text3{
+        background-color: black;
+        color:white;
+        border:none;
+        padding:10px 15px;
+    }
+    .period3{
+        display: flex;
+        justify-content: space-between;
+    }
+    .period3{
+        margin-bottom: 15px;
+    }
+    .bgimg2{
+        background-image: url("fruits.jpg");
+        background-position: center;
+        background-size: cover;
+
+    }
+    .eleven{
+        float:center;
+        width;70%;
+        text-align: center;
+        margin-top:20px;
+
+    }
+    .eleven img{
+        width:70%;
+        height:60%;
+    }
+    .period4{
+        display: grid;
+        grid-area: auto;
+    }
+    .orange{
+        font-size: 50px;
+        align-items: center;
+        text-align: center;
+    }
+    .label1{
+        margin-top: 10%;
+        text-align: left;
+        margin-right: 50%;
+    }
+    .label1 form{
+        display: grid;
+        grid-template-columns: auto;
+        padding:60%;
+        row-gap: initial;
+        text-decoration: none;
+    }
+    .c{
+        background-color: red;
+        color:white;
+        padding:10px 15px;
+        border:none;
+    }
+    .c{
+        text-decoration: none;
+    }
+    .twelve{
+        font-size: 50%;
+        height:50%;
+        
+    }
+    .period5{
+        display: flex;
+        justify-content: right;
+        margin-bottom: 10%;
+    }
+    .fourteen{
+        text-align: center;
+    }
+    .bgimg{
+        background-image: url("map.jpg");
+        background-position: center;
+        background-size: cover;
+    
+    }
+    .fifteen{
+        width:20%;
+        text-align: center;
+    }
+    .sixteen{
+        width:20%;
+        text-align: center;
+    }
+    .main5{
+        display: flex;
+        justify-content: left;
+        margin-top: 10%;
+    }
+    .seventeen{
+        width:20%;
+        text-align: center;
+        float:center;
+    }
+    .eighteen{
+        text-align: center;
+    }
+    .main6{
+        display: flex;
+        justify-content: right;
+    }
+    .sub{
+        background-color: red;
+        color:white;
+        border:none;
+        padding:10px 15px;
+    }
+    .nineteen{
+        display: block;
+    }
+    .nineteen{
+        background-color: skyblue;
+        padding:10px 15px;
+        color:blue;
+    }
+}
+    
+
+
+
+    

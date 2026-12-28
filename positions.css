@@ -1,0 +1,36 @@
+.one{
+    width: 400px;
+    height: 400px;
+    background-color: skyblue;
+    position: relative;
+    /* border: 2px solid red; */
+    outline: 2px solid blue;
+    outline-offset: -20px;
+
+    /* border-radius: 50%; */
+}
+
+.one h1{
+    position: absolute;
+    bottom: 50px;
+    right: 100px;
+}
+
+i{
+    font-size: 50px;
+    color: orange;
+    margin-left: 1000px;
+    position: relative;
+    position: fixed;
+}
+
+
+.span{
+    position: relative;
+    border-top-left-radius: 5px;
+    
+}
+.p{
+    position:relative;
+    bottom:20px;
+}

@@ -1,0 +1,19 @@
+p{
+    color: orange;
+}
+
+h1{
+    background-color: skyblue;
+    width: 72px;
+    /* padding: 50px 30px 20px 10px; */
+    padding-top: 50px;
+    /* margin-top: -50px; */
+    margin-left: 100px;
+    border-top: 2px dotted red;
+}
+
+.one{
+    border: 2px solid black;
+    width: 300px;
+    height: 300px;
+}
